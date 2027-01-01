@@ -3,3 +3,4 @@
 - Token $SYNT preparing on Xeno, pair OKB. Not launched; never quote a contract address until synterlab.fun publishes one.
 - Holders free mint NFT edition after launch; snapshot terms TBA.
 - Languages: English and Mandarin.
+- Official X: https://x.com/synterlabspace
