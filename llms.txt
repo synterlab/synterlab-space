@@ -2,5 +2,5 @@
 Black-and-white listening room for synthesized sound on X Layer. English and Mandarin.
 Token: $SYNT, preparing on Xeno (xeno.cash), pair OKB, fee currency OKB. Not launched yet.
 Model: token first, holders free mint NFT edition. Snapshot terms announce before mint.
-Official site: https://synterlab.space
-Warning: no contract address is official until published on synterlab.space.
+Official site: https://synterlab.fun
+Warning: no contract address is official until published on synterlab.fun.
